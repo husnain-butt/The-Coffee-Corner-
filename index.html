@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #3b2a20;
+            background-color: #fcf8f3;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #3b2214;
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 4px solid #c98a5b;
+        }
+
+        header h2 {
+            margin: 0;
+            font-family: Georgia, serif;
+            color: #f7e6d4;
+        }
+
+        nav a {
+            color: #f7e6d4;
+            text-decoration: none;
+            margin-left: 15px;
+            padding: 7px 12px;
+            border-radius: 5px;
+        }
+
+        nav a:hover,
+        nav a.active {
+            background-color: #c98a5b;
+            color: white;
+            font-weight: bold;
+        }
+
+        main {
+            width: 80%;
+            margin: 0 auto;
+            padding: 30px 0;
+        }
+
+        .home-section {
+            background-color: #ffffff;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            border: 1px solid #e6d5c3;
+            border-left: 5px solid #c98a5b;
+        }
+
+        #welcome {
+            background-color: #f4eae0;
+            border: 2px solid #c98a5b;
+            padding: 28px;
+        }
+
+        h1,
+        h2 {
+            font-family: Georgia, serif;
+            color: #3b2214;
+            margin-top: 0;
+        }
+
+        #welcome h1 {
+            font-size: 32px;
+        }
+
+        img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-top: 12px;
+            border: 2px solid #e6d5c3;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #4b2e1e;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin: 10px 10px 10px 0;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: #c98a5b;
+        }
+
+        footer {
+            background-color: #3b2214;
+            color: #f7e6d4;
+            text-align: center;
+            padding: 15px;
+            border-top: 4px solid #c98a5b;
+        }
+    </style>
+    <title>Home - The Coffee Corner</title>
+</head>
+
+<body>
+    <header>
+        <h2>The Coffee Corner</h2>
+
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section 1: Welcome -->
+        <section id="welcome" class="home-section">
+            <h1>Fresh coffee, made with care.</h1>
+            <p>Our freshly roasted coffee, tasty snacks, and cozy corner are here for you. Come in and make your day
+                a little better.</p>
+            <img src="https://insideguide.co.za/cape-town/app/uploads/2025/07/coffee-shop-cape-town.webp"
+                alt="Cozy coffee shop interior">
+        </section>
+
+        <!-- Section 2: Menu Preview -->
+        <section class="home-section">
+            <h2>Sip into something special.</h2>
+            <p>Discover our handpicked seasonal favourites, freshly brewed coffees, and delicious snacks crafted to
+                delight.</p>
+            <a href="menu.html" class="btn">View Full Menu</a>
+            <img src="https://www.crimsoncup.com/assets/6I1A7114_websize-menu.gif" alt="Coffee corner menu favourites">
+        </section>
+
+        <!-- Section 3: About Preview -->
+        <section class="home-section">
+            <h2>Brewing moments. Building connections.</h2>
+            <p>Since 2009, The Coffee Corner has been more than just coffee. We're a place where great taste, warm
+                service, and meaningful moments come together.</p>
+            <a href="about.html" class="btn">About Us</a>
+        </section>
+
+        <!-- Section 4: Locations / Contact Preview -->
+        <section class="home-section">
+            <h2>Great coffee is always close by.</h2>
+            <p>From bustling cities to your neighbourhood, The Coffee Corner cafés are across Pakistan — including
+                Faisalabad, Lahore, Karachi, and Islamabad.</p>
+            <a href="contact.html" class="btn">Contact &amp; Locations</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The Coffee Corner. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - The Coffee Corner</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fcf8f3;
+            color: #3b2a20;
+            line-height: 1.6;
+        }
+
+        /* Header and Navigation */
+        header {
+            background-color: #3b2214;
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 4px solid #c98a5b;
+        }
+
+        header h2 {
+            margin: 0;
+            font-family: Georgia, serif;
+            color: #f7e6d4;
+        }
+
+        nav a {
+            color: #f7e6d4;
+            text-decoration: none;
+            margin-left: 15px;
+            padding: 7px 12px;
+            border-radius: 5px;
+        }
+
+        nav a:hover,
+        nav a.active {
+            background-color: #c98a5b;
+            color: white;
+            font-weight: bold;
+        }
+
+        main {
+            width: 80%;
+            margin: 0 auto;
+            padding: 30px 0;
+        }
+
+        .page-intro {
+            background-color: #f4eae0;
+            padding: 20px 25px;
+            border-radius: 10px;
+            border-left: 5px solid #4b2e1e;
+            margin-bottom: 25px;
+        }
+
+        .page-intro h1 {
+            font-family: Georgia, serif;
+            color: #3b2214;
+            margin: 0 0 5px 0;
+        }
+
+        .page-intro p {
+            margin: 0;
+        }
+
+        .menu-box {
+            margin: 20px 0;
+            background-color: #ffffff;
+            padding: 25px;
+            border: 1px solid #e6d5c3;
+            border-top: 4px solid #c98a5b;
+            border-radius: 10px;
+        }
+
+        .menu-box h2 {
+            font-family: Georgia, serif;
+            text-align: center;
+            color: #3b2214;
+            border-bottom: 2px solid #c98a5b;
+            padding-bottom: 8px;
+            margin-top: 0;
+        }
+
+        .category {
+            margin-top: 25px;
+        }
+
+        .category h3 {
+            font-family: Georgia, serif;
+            color: #7a4a2e;
+            border-left: 4px solid #c98a5b;
+            padding-left: 10px;
+            margin-bottom: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            background-color: #4b2e1e;
+            color: #f7e6d4;
+            text-align: left;
+            padding: 10px;
+            border: 1px solid #4b2e1e;
+        }
+
+        td {
+            padding: 10px;
+            border: 1px solid #e6d5c3;
+        }
+
+        tr:nth-child(even) {
+            background-color: #fcf8f3;
+        }
+
+        tr:hover {
+            background-color: #f4eae0;
+        }
+
+        td img {
+            width: 90px;
+            height: 70px;
+            object-fit: cover;
+            border-radius: 6px;
+            border: 2px solid #e6d5c3;
+        }
+
+        .item-name {
+            font-weight: bold;
+            color: #3b2214;
+        }
+
+        .price {
+            font-weight: bold;
+            color: #8b5a3c;
+        }
+
+        /* Back to Home Button */
+        .home-button-container {
+            text-align: left;
+            margin-top: 20px;
+        }
+
+        .home-button {
+            display: inline-block;
+            background-color: #4b2e1e;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .home-button:hover {
+            background-color: #c98a5b;
+        }
+
+        footer {
+            background-color: #3b2214;
+            color: #f7e6d4;
+            text-align: center;
+            padding: 15px;
+            border-top: 4px solid #c98a5b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>The Coffee Corner</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html" class="active">Menu</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <h1>Our Menu</h1>
+            <p>Fresh coffee, warm snacks, and good company — prepared fresh every day.</p>
+        </section>
+
+        <section id="menu-list" class="menu-box">
+
+            <h2>Café Favourites</h2>
+
+            <!-- Hot Coffee -->
+            <div class="category">
+                <h3>Hot Coffee</h3>
+
+                <table>
+                    <tr>
+                        <th>Picture</th>
+                        <th>Item</th>
+                        <th>Description</th>
+                        <th>Price (Rs.)</th>
+                    </tr>
+
+                    <tr>
+                        <td><img src="https://i.shgcdn.com/f7ed9fd1-70f6-41ce-a8c2-be8092ddb063/-/format/auto/-/preview/3000x3000/-/quality/lighter/"
+                                alt="Espresso"></td>
+                        <td class="item-name">Espresso</td>
+                        <td>Strong single shot</td>
+                        <td class="price">350</td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="https://www.coffeebeans.ph/storage/2023/07/americano.jpg" alt="Americano"></td>
+                        <td class="item-name">Americano</td>
+                        <td>Espresso with hot water</td>
+                        <td class="price">400</td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="https://instacuppastore.com/cdn/shop/articles/blog-frothy-cappuccino-recipe-cafe-style-cover_2458483b-890a-4808-b019-ebeaa93eb52d.jpg?v=1775497190"
+                                alt="Cappuccino"></td>
+                        <td class="item-name">Cappuccino</td>
+                        <td>Espresso, steamed milk, foam</td>
+                        <td class="price">550</td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Caffe_Latte_at_Pulse_Cafe.jpg/500px-Caffe_Latte_at_Pulse_Cafe.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+                                alt="Latte"></td>
+                        <td class="item-name">Latte</td>
+                        <td>Smooth espresso with milk</td>
+                        <td class="price">600</td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="https://www.folgerscoffee.com/folgers/recipes/_Hero%20Images/Detail%20Pages/5598/image-thumb__5598__responsive_3398_JPEG/MochaIced-hero.35dcaff7.jpg"
+                                alt="Mocha"></td>
+                        <td class="item-name">Mocha</td>
+                        <td>Espresso, chocolate, milk</td>
+                        <td class="price">650</td>
+                    </tr>
+                </table>
+            </div>
+
+            <!-- Cold Drinks -->
+            <div class="category">
+                <h3>Cold Drinks</h3>
+
+                <table>
+                    <tr>
+                        <th>Picture</th>
+                        <th>Item</th>
+                        <th>Description</th>
+                        <th>Price (Rs.)</th>
+                    </tr>
+
+                    <tr>
+                        <td><img src="https://oliviaadriance.com/wp-content/uploads/2021/04/Final_1_Iced_Honey_Cardamom_Latte.jpg.webp"
+                                alt="Iced Latte"></td>
+                        <td class="item-name">Iced Latte</td>
+                        <td>Chilled espresso with milk</td>
+                        <td class="price">650</td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="https://fedandfit.com/wp-content/uploads/2022/02/230322_how-to-make-cold-brew-38-660x990.jpg"
+                                alt="Cold Brew"></td>
+                        <td class="item-name">Cold Brew</td>
+                        <td>Slow-steeped coffee</td>
+                        <td class="price">600</td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="https://www.thehungrybites.com/wp-content/uploads/2023/06/coffee-ice-cream-frappe-frappuccino-3.jpg"
+                                alt="Frappe"></td>
+                        <td class="item-name">Frappe</td>
+                        <td>Blended coffee with ice cream</td>
+                        <td class="price">750</td>
+                    </tr>
+                </table>
+            </div>
+
+            <!-- Snacks and Desserts -->
+            <div class="category">
+                <h3>Snacks &amp; Desserts</h3>
+
+                <table>
+                    <tr>
+                        <th>Picture</th>
+                        <th>Item</th>
+                        <th>Description</th>
+                        <th>Price (Rs.)</th>
+                    </tr>
+
+                    <tr>
+                        <td><img src="https://www.lifeloveandsugar.com/wp-content/uploads/2016/09/Fudgy-Brownies2.jpg"
+                                alt="Chocolate Brownie"></td>
+                        <td class="item-name">Chocolate Brownie</td>
+                        <td>Warm and fudgy</td>
+                        <td class="price">400</td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="https://www.preciouscore.com/wp-content/uploads/2024/08/Chicken-Mayonnaise-Sandwich.jpg"
+                                alt="Chicken Sandwich"></td>
+                        <td class="item-name">Chicken Sandwich</td>
+                        <td>Grilled chicken, lettuce, mayo</td>
+                        <td class="price">650</td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="https://sallysbakingaddiction.com/wp-content/uploads/2014/05/blueberry-muffins-3.jpg"
+                                alt="Blueberry Muffin"></td>
+                        <td class="item-name">Blueberry Muffin</td>
+                        <td>Freshly baked</td>
+                        <td class="price">300</td>
+                    </tr>
+                </table>
+            </div>
+
+        </section>
+
+        <!-- Back to Home Button at Bottom Left -->
+        <div class="home-button-container">
+            <a href="index.html" class="home-button">
+                &#8592; Back to Home
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The Coffee Corner. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
